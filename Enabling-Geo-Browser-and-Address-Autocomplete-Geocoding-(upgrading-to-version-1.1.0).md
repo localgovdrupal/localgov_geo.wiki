@@ -60,3 +60,9 @@ You can now change any content types with Geo Entity fields to use the Entity Br
 The form widget settings for Directory Venue can be found at Structure > Content types > Directory venue selecting the Manage form display tab.
 
 ![Home > Administration > Structure > Content types > Directory venue | Mange form display tab | Highlighting the Location field](images/upgrade-1.1.0-geo-venue-manage-fields.png)
+
+By LocalGov Drupal Directories module defaults this used 'Inline entity form - Simple' widget which is great for creating new entities, of just one type, each time. Switching to the Entity Browser will allow selecting existing addresses, so not duplicating them (and information like accessibility), it will also allow adding 'Area' types as well as 'Addresses'.
+
+Switch to 'Entity Browser' widget.
+
+![Drop down selecting the Entity Browser for the widget for Location field](images/upgrade-1.1.0-geo-venue-manage-fields-choose-entity-browser.png)
