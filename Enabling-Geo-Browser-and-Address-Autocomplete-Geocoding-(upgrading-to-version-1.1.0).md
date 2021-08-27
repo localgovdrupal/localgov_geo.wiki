@@ -51,4 +51,12 @@ Click on the settings 'cog' (right) to configure this new widget.
 
 ![Addressfield autocomplete settings](images/upgrade-1.1.0-geo-address-manage-form-display-address-widget-settings.png)
 
-Enable the desired **geocoders**. You can have more than one, they are run in order. The default enabled is just Openstreetmap Nominatim - you probably want one that has more data for your area. You also want to configure the widget to populate the **Co-ordinates** to the **location (location) [geofield]** select it in the drop down. 
+Enable the desired **geocoders**. You can have more than one, they are run in order. The default enabled is just Openstreetmap Nominatim - you probably want one that has more data for your area. You also want to configure the widget to populate the **Co-ordinates** to the **location (location) [geofield]** select it in the drop down.
+
+## 4. Update Directory Venue to use the Geo Browser
+
+You can now change any content types with Geo Entity fields to use the Entity Browser supplied with the upgraded LocalGov Geo module. The one content type supplied by default is the from the **LocalGov Directory Venue** module.
+
+The form widget settings for Directory Venue can be found at Structure > Content types > Directory venue selecting the Manage form display tab.
+
+![Home > Administration > Structure > Content types > Directory venue | Mange form display tab | Highlighting the Location field](images/upgrade-1.1.0-geo-venue-manage-fields.png)
