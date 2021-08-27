@@ -23,3 +23,20 @@ Here edit the **Address** (postal_address) field; and set the Geocoding to none:
 This setting can also be seen, and removed, in the configuration `field.field.localgov_geo.address.postal_address.yml` third party settings if preferred.
 
 You can now uninstall the **Geocoder Address** (geocoder_address) module if it's no longer used elsewhere.
+
+## 3. Update Form Widgets to use new Autocomplete Geocoding options
+
+Still in Structure > Geo type > Address, but this time 'Manage form display':
+
+![Home > Administration > Structure > Geo type entities > Edit Address > Manage form display | Inline tab ](images/upgrade-1.1.0-geo-address-manage-form-display.png)
+
+There should be 'Default' and 'Inline' displays. You probably want to change both. 'Inline' is the form display used, by default, for the **Directory Entry** location.
+
+### Location field
+
+Clicking on the settings 'cog' on the location. This should be in the 'Geofield Map' mode, although any widget with 'lon' and 'lat' fields should work. The cog is on right:
+
+![Geofield Map widget options](images/upgrade-1.1.0-geo-address-manage-form-display-location-field.png)
+
+* Disable geocoding
+* Enable visibility of the Longitude and Latitude fields, if they weren't already.
