@@ -16,7 +16,7 @@ Go to update the fields of the Geo Type (Administration > Structure > Geo Type >
 
 Here edit the **Address** (postal_address) field; and set the Geocoding to none:
 
-![Edit address field configuration[(images/upgrade-1.1.0-geo-address-manage-fields-addressfield.png)
+![Edit address field configuration](images/upgrade-1.1.0-geo-address-manage-fields-addressfield.png)
 
 **If this option is not visible:** it might still be active. The setting isn't removed on uninstallation of the module, and **Geocoder** module still operates on the setting! To check, and disable it, you have to (re-)enable the **Geocoder Address** (geocoder_address) module. The setting will then be visible.
 
