@@ -66,3 +66,13 @@ By LocalGov Drupal Directories module defaults this used 'Inline entity form - S
 Switch to 'Entity Browser' widget.
 
 ![Drop down selecting the Entity Browser for the widget for Location field](images/upgrade-1.1.0-geo-venue-manage-fields-choose-entity-browser.png)
+
+Select the cog (right) to change the settings and save:
+
+![Entity Browser settings open for Location field](images/upgrade-1.1.0-geo-venue-manage-fields-entity-browser-settings.png)
+
+Changes from the defaults you will want in **Entity browser** to select **Geo Browser** and probably (it works better on the form) change to **Show widget details as open by default**.
+
+## Done
+
+When you go to create a new venue, or edit an existing one, you should new Entity Browser field, and configured address search.
