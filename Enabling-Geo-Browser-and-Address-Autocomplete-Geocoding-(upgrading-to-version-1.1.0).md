@@ -40,3 +40,9 @@ Clicking on the settings 'cog' on the location. This should be in the 'Geofield 
 
 * Disable geocoding
 * Enable visibility of the Longitude and Latitude fields, if they weren't already.
+
+### Addressfield
+
+Change the widget from 'Address' to 'Address autocomplete', this is a new widget just installed by upgrading the LocalGov Geo module. You probably want to move the address to the top of the form as well.
+
+![Address field moved to the top of the form, and widget being changed to Address autocomplete](images/upgrade-1.1.0-geo-address-manage-form-display-address-widget-type.png)
