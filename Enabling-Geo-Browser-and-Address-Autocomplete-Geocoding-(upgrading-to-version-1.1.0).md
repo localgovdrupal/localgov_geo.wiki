@@ -3,7 +3,7 @@ If you have installed before then you can manually change your site to use the n
 
 ## 1. Update module and database
 
-In the normal way upgrade the module - eg: `composer upgrade localgovdrupal/localgov_geo` - and then run the database updates - eg: `drush updatedb`. 
+In the normal way upgrade the module - eg: `composer update localgovdrupal/localgov_geo` - and then run the database updates - eg: `drush updatedb`. 
 These updates include adding labels to existing entities and importing the configuration for the Geo Browser.
 
 ## 2. Stop populating the address field from the point on the map
