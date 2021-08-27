@@ -46,3 +46,9 @@ Clicking on the settings 'cog' on the location. This should be in the 'Geofield 
 Change the widget from 'Address' to 'Address autocomplete', this is a new widget just installed by upgrading the LocalGov Geo module. You probably want to move the address to the top of the form as well.
 
 ![Address field moved to the top of the form, and widget being changed to Address autocomplete](images/upgrade-1.1.0-geo-address-manage-form-display-address-widget-type.png)
+
+Click on the settings 'cog' (right) to configure this new widget.
+
+![Addressfield autocomplete settings](images/upgrade-1.1.0-geo-address-manage-form-display-address-widget-settings.png)
+
+Enable the desired **geocoders**. You can have more than one, they are run in order. The default enabled is just Openstreetmap Nominatim - you probably want one that has more data for your area. You also want to configure the widget to populate the **Co-ordinates** to the **location (location) [geofield]** select it in the drop down. 
