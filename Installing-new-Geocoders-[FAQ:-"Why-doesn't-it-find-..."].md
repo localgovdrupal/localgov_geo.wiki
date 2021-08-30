@@ -12,6 +12,8 @@ Geocoders such as ArcGIS, Google, Mapbox, Here, OpenCage etc. can be added with 
 
 To be allowed to store Geocode results you will need a paid account with permission to do so. You then create an 'oAuth 2.0' app.
 
+Logging into you ArcGIS account you will see something like:
+
 ![ArcGIS Online add auth 2.0 app](images/enabling-geocoder-02-provider-arcgis-oauth.png)
 
 The app has a Client ID, and a Client secret. It also has a temporary token. You don't need this as Drupal Geocoder will generate them when required.
