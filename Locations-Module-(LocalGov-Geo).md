@@ -6,7 +6,7 @@ The Address type autocompletes. It has space for accessibility information, and 
 
 ![Creating an address](images/create-address.gif)
 
-You can use different providers for you address autocomplete, for example which ever you Geo department already has an account with, [check the Installing new geocoders page for technical details](https://github.com/localgovdrupal/localgov_geo/wiki/Installing-new-Geocoders-%5BFAQ:-%22Why-doesn't-it-find-...%22%5D).
+You can use different providers for you address autocomplete, for example whichever your Geo department already has an account with, [check the Installing new geocoders page for technical details](https://github.com/localgovdrupal/localgov_geo/wiki/Installing-new-Geocoders-%5BFAQ:-%22Why-doesn't-it-find-...%22%5D).
 
 ## Areas
 
