@@ -2,7 +2,7 @@ The LocalGov Geo module provides reusable locations, both addresses and areas. B
 
 ## Addresses
 
-The Address type, autocompletes. It has space for accessibility information, and hidden ID for relating to your Geo system if needed. Other fields can be added as required.
+The Address type autocompletes. It has space for accessibility information, and hidden ID for relating to your Geo system if needed. Other fields can be added as required.
 
 ![Creating an address](images/create-address.gif)
 
@@ -10,7 +10,7 @@ You can use different providers for you address autocomplete, for example which 
 
 ## Areas
 
-You can also create areas, for example: ward, conservation area boundaries; parks. Again additional fields can be added as required.
+You can also create areas, for example: ward, conservation area boundaries, parks. Again additional fields can be added as required.
 
 ![Creating an area](images/create-area.gif)
 
